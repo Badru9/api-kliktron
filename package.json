@@ -1,0 +1,20 @@
+{
+  "name": "api-kliktron",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kliktron Backend API — User & Product CRUD with JWT Auth",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "nodemon": "^3.1.14",
+    "uuid": "^11.1.0"
+  }
+}
